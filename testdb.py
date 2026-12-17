@@ -5,3 +5,4 @@ db=connect_db()
 if db:
     print("Database connection established successfully.")
     db.close()
+
